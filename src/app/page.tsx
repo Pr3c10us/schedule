@@ -1742,10 +1742,7 @@ export default function Home() {
             </main>
 
             {/* Day Detail Dialog */}
-            <Dialog
-                open={dialogOpen}
-                onOpenChange={setDialogOpen}
-            >
+            <Dialog open={dialogOpen} onOpenChange={setDialogOpen}>
                 <DialogContent className="max-w-2xl max-h-[80vh] overflow-auto">
                     <DialogTitle>Day Details</DialogTitle>
                     {selectedDay && (
